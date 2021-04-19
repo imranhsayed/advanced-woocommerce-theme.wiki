@@ -3,3 +3,4 @@
 * [Tailwind Components](https://tailblocks.cc/)
 * [Variable Products](https://docs.woocommerce.com/document/variable-product/#section-1)
 * [Product Attributes](https://docs.woocommerce.com/document/managing-product-taxonomies/#section-6)
+* [Create Global Attributes](https://docs.woocommerce.com/document/managing-product-taxonomies/#set-global-attributes)
